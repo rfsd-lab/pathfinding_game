@@ -2,7 +2,6 @@
 
 An interactive **Pygame** visualizer and headless benchmarking suite comparing **Dijkstra's algorithm** and **A\*** on a 2D grid with weighted terrain.
 
-![Pathfinding Lab Screenshot Placeholder](docs/screenshot_placeholder.png)
 *(Screenshot placeholder: replace with an actual capture of single-algorithm or side-by-side comparison mode.)*
 
 ---
